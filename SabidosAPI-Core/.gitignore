@@ -6,4 +6,15 @@ obj/
 *.log
 *.userosscache
 *.sln.docstates
-.vs/
+*.DotSettings.user
+
+appsettings.Development.json
+appsettings.*.local.json
+*.env
+*.env.*
+!.env.example
+
+*.mdf
+*.ldf
+*.bak
+*.dacpac
